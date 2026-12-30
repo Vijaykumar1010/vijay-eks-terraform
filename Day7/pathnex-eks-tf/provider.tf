@@ -20,9 +20,9 @@ provider "aws" {
 
 provider "helm" {
   kubernetes = {
-    host = aws_eks_cluster.pathnex.endpoint
+    host = aws_eks_cluster.booking.endpoint
     cluster_ca_certificate = base64decode(
-      aws_eks_cluster.pathnex.certificate_authority[0].data
+      aws_eks_cluster.booking.certificate_authority[0].data
     )
 
     exec = {

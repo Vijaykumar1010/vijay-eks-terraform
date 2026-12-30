@@ -1,13 +1,13 @@
-resource "aws_eks_node_group" "pathnex-NG" {
-  cluster_name    = aws_eks_cluster.pathnex.name
-  node_group_name = "pathnex-nov-ng"
+resource "aws_eks_node_group" "Vijay-NG" {
+  cluster_name    = aws_eks_cluster.Vijay.name
+  node_group_name = "Vijay-nov-ng"
 
   node_role_arn = aws_iam_role.eks_node_role.arn
 
   subnet_ids = [
-    "subnet-0c8e402019bf39260",
-    "subnet-036e80f1443e50c12",
-    "subnet-06fe4b0251c95b8a1"
+    "subnet-0d27d85217a2c2ad9",
+    "subnet-0dcbb62c5d739ba3f",
+    "subnet-05f51519cb9a764a6"
   ]
 
   version        = "1.36"
@@ -24,7 +24,7 @@ resource "aws_eks_node_group" "pathnex-NG" {
 
   tags = {
     "k8s.io/cluster-autoscaler/enabled"          = "true"
-    "k8s.io/cluster-autoscaler/Pathnex-nov-2026" = "owned"
+    "k8s.io/cluster-autoscaler/Vijay-nov-2026" = "owned"
   }
 
   lifecycle {
@@ -41,10 +41,10 @@ resource "aws_eks_node_group" "pathnex-NG" {
   }
 
   remote_access {
-    ec2_ssh_key = "Pathnex.pem"
+    ec2_ssh_key = "vijay-test.pem"
 
     source_security_group_ids = [
-      "sg-0d257e9dec69dbffd"
+      "sg-040d287558cce9c83"
     ]
   }
 

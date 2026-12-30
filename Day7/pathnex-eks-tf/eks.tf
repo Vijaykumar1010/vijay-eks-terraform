@@ -1,5 +1,5 @@
 resource "aws_eks_cluster" "pathnex" {
-  name     = "Pathnex-Nov-2026"
+  name     = "Vijay-Nov-2026"
   role_arn = aws_iam_role.eks_cluster_role.arn
   version  = "1.36"
 
